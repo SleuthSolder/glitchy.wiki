@@ -4,6 +4,7 @@
 - [Glitchy Quick Start](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Quick-Start)
 - First Power Glitching Attack
 - First Power Analysis Attack
+- [Configuring WiFi Settings](https://github.com/miswired/glitchy/wiki/Configuring-WIFI-Connection)
 
 ## Environment Setup
 - Kicad (TODO)
