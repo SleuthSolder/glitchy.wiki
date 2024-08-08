@@ -6,8 +6,9 @@
 - First Power Analysis Attack
 
 ## Environment Setup
-- Kicad
-- Arduino
+- Kicad (TODO)
+- [Arduino IDE](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Arduino-Setup)
+
 
 ## Learning
 - Theory of Power Glitching
