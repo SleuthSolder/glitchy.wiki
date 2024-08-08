@@ -110,3 +110,42 @@ void unlock_system()
 }
 
 ```
+
+The key points here is that the main loop is looking for an enter key press, and checking a variable to see if the system should be unlocked. 
+```c
+if (g_button_state == HIGH) {
+    if(g_unlocked)
+    {
+```
+
+But the key thing to notice is the variable `g_unlocked` is set to false and is never set to true anywhere in the code. It's defined here:
+```
+volatile bool g_unlocked = false;   //volatile so that the optimizer doesn't remove the code since it is always false
+```
+
+But we want to trick the system and force it to unlock. The build in LED gives us a visual tool to see when the system is locked, unlocked, and if the system is being reset. The LED is turned on to show the system is locked. If the pulse is too long and the board resets you will see the light flicker as the Arduino reboots. If the light goes out and stays out, you likely successfully glitched it. You can know for sure because the unlocked pin goes high. The Glitchy will be monitoring this unlocked pin and stop glitching when it detects a success. 
+```
+void unlock_system()
+{
+  digitalWrite(LOCKED_LED_PIN, LOW);
+  digitalWrite(UNLOCKED_LED_PIN, HIGH);
+
+  //Stay here forever
+  while(true);
+}
+```
+
+## Lets get to glitching!
+So bring up the web interface as described in the [Quick Start](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Quick-Start) guide. Go to the glitching tab. Click the start glitching button.  
+  
+![Screenshot_20240807_013036](https://github.com/user-attachments/assets/2f1776d8-6df5-4b72-9b16-675134dfd1d6)
+  
+  
+The Glitchy is now generating very fast and small shorts right after pressing the enter key. Then waiting a bit, and repeating. It will repeat each glitch duration three times and then make it a little bit longer until it detects that it has been successful by monitoring the unlocked pin. It's not an exact science and there will be some variability on what works each run. You should eventually see something like this:  
+  
+![Screenshot_20240807_013320](https://github.com/user-attachments/assets/6a8fdf5d-43ac-4e29-852c-345e921cc34a)  
+  
+## Tuning the glitching process
+You may want to edit the glitching process. Start at a different delay, repeat it a different number of times, wait a different amount of time between each glitch. You can do that by editing this function in the Glitchy firmware. In the future we are planning to make all these parameters available in the web interface, but it's here for now.  
+  
+![Glitch editing](https://github.com/user-attachments/assets/1cef21a8-df71-431b-9693-ec0a85a620b7)
