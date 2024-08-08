@@ -30,8 +30,20 @@ Connect the two wires you just soldered to the Glitchy's Glitch screw terminals.
   
   
 **IMPORTANT**  
-We need to make sure we connect the Arduino's GND to the Glitchy's GND. This is needed for us to effectively turn the FET on and off. We do this by using one of the male to male jumper wires and putting in in the header on both boards marked GND.  
+We need to make sure we connect the Arduino's GND to the Glitchy's GND. This is needed for us to effectively turn the FET on and off. We also need it to create a common reference for the enter switch signal we will be driving and the unlocked signal we will be monitoring. We do this by using one of the male to male jumper wires and putting in in the header on both boards marked GND.  
   
 ![20240801_153827](https://github.com/user-attachments/assets/ccf697e7-1f51-4994-8e02-3813cdd2b882)
+  
+  
+Next we need to connect the wires between the boards for sending an enter command and a wire to detect the pin going high indicating the glitch was a success. These two represent something like the enter key on a keypad you press and the electronic lock checks your password. And the unlocked signal represents something like an indicator LED or door latch power signal form the lock that we are monitoring. Of course here, we are using this as a controlled lab setup so they are just pins going high and low.  
+
+Glitchy pin /Arduino pin
+11 / 11
+12 / 12  
+  
+![20240806_222526](https://github.com/user-attachments/assets/2aca6811-1d09-4adf-9771-5714e5128b11)
+  
+  
+![20240806_222558](https://github.com/user-attachments/assets/c19f83cc-5084-4d22-a91b-15d594d36d17)
   
   
