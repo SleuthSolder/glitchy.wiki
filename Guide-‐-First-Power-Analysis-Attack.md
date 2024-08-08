@@ -123,3 +123,23 @@ The Key part of the code here is the calculation of the prime number on key 3.
   
 Our goal is to see a difference in power for that key.
 
+## Adjust the analog front end
+As in the glitch example, connect to the board, but go do the Power Analysis Setup screen.   
+  
+![Adjusting bias](https://github.com/user-attachments/assets/ce92575f-f642-4cc3-bec7-70e5f0a00dde)  
+  
+Turn the feed on and you should see some streaming voltages. These two voltages are the bias point mid amp and the amp output. The analog front end will be explained in depth the circuit theory section of the wiki, here we will gloss over the more in depth details. 
+
+The first thing we need to do is set the sensor resistor. The goal is to get the highest resistance that will not prevent the Arduino from functioning correctly. The higher the resistance, the bigger the signal we can detect.   
+
+![20240806_224639](https://github.com/user-attachments/assets/68025d31-83a7-4764-8c7c-6ec5799af806)
+  
+Reading the front of the board, you can see in the example that I have 7 ohms set up here. If I try to configure 10 ohms I notice the LED gets pretty dim and I am concerned about browning out the Uno.  
+
+**IMPORTANT**  
+The #8 switch needs to be set to shorted (ON position). This switch is there to let you install a resistor of any resistance that you like into the R21 position and use that. Since there is nothing installed there currently, leaving it open and not shorted out will mean you do not complete the circuit and you will not power the Arduino. So if you are getting no power to the Arduino, check that.  
+
+
+
+
+## Running the analysis
