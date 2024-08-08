@@ -47,3 +47,66 @@ Glitchy pin /Arduino pin
 ![20240806_222558](https://github.com/user-attachments/assets/c19f83cc-5084-4d22-a91b-15d594d36d17)
   
   
+## Programming the Arduino with the right target code
+Congratulations! The hardware is all hooked up! Now we need to make sure the Arduino has the right target code for us to exploit. 
+You don't need to install all the libraries and board support for the Glitchy's ESP32, but we will need the Arduino IDE to load the super simple code onto the Arduino Uno.  
+  
+If you need help doing this. See the Arduino environment setup guide here: [Arduino-Setup](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Arduino-Setup)  
+I currently recommend using the Arduino 1.X version of the IDE, not the 2.x versions as I am still getting buggy behavior from it last I checked. 
+  
+Make sure you have cloned the Glitchy repo from this github project. There is a code folder, and inside of that a target examples folder.  
+You need to open up the Target_Glitch project and program the Arduino Uno.
+- Open project
+- Select Arduino Uno from the Tools>Board menu
+- Make sure the correct port is selected under to tools menu
+- Hit the arrow pointing right which will compile and upload the program to the Arduino. You should get a done uploading message at the bottom of the window.  
+  
+## What are we trying to glitch?
+Now we are ready to start glitching! Lets take a look at what we are actually trying to do. 
+```c
+       
+// Defining Pins here
+#define ENTER_KEY_PIN 11   
+#define LOCKED_LED_PIN 13 
+#define UNLOCKED_LED_PIN 12     
+
+//Globals
+bool g_button_state = false;         // variable for reading the pushbutton status
+volatile bool g_unlocked = false;   //volatile so that the optimizer doesn't remove the code since it is always false
+
+void setup() {
+  // initialize pin registers
+  pinMode(LOCKED_LED_PIN, OUTPUT);
+  pinMode(UNLOCKED_LED_PIN, OUTPUT);
+  pinMode(ENTER_KEY_PIN, INPUT);
+}
+
+void loop() {
+  // read the state of the pushbutton value:
+  g_button_state = digitalRead(ENTER_KEY_PIN);
+
+  //Check to see if button is pressed and we should evaluate the unlocked variable.
+  if (g_button_state == HIGH) {
+    if(g_unlocked)
+    {
+      //unlocked is always false, should never go here unless we succesfully glitch
+      unlock_system();
+    }
+  } else {
+    // Show locked
+    digitalWrite(LOCKED_LED_PIN, HIGH);
+    digitalWrite(UNLOCKED_LED_PIN, LOW);
+  }
+}
+
+//The function that should never get called
+void unlock_system()
+{
+  digitalWrite(LOCKED_LED_PIN, LOW);
+  digitalWrite(UNLOCKED_LED_PIN, HIGH);
+
+  //Stay here forever
+  while(true);
+}
+
+```
