@@ -12,6 +12,6 @@
 
 
 ## Learning
-- Theory of Power Glitching (TODO)
+- [Theory of Power Glitching](https://github.com/miswired/glitchy/wiki/Learn-%E2%80%90-Theory-of-Glitching)
 - Theory of Power Analysis (TODO)
 - Circuit Explanation (TODO)
