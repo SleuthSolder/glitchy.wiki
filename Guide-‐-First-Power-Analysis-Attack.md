@@ -124,17 +124,18 @@ The Key part of the code here is the calculation of the prime number on key 3.
 Our goal is to see a difference in power for that key.
 
 ## Adjust the analog front end
-As in the glitch example, connect to the board, but go do the Power Analysis Setup screen.   
+As in the glitch example, connect to the board, but go do the Power Analysis Setup screen. And turn on the streaming.
   
-![Adjusting bias](https://github.com/user-attachments/assets/ce92575f-f642-4cc3-bec7-70e5f0a00dde)  
-  
-Turn the feed on and you should see some streaming voltages. These two voltages are the bias point mid amp and the amp output. The analog front end will be explained in depth the circuit theory section of the wiki, here we will gloss over the more in depth details. 
+![Screenshot_20240929_113242](https://github.com/user-attachments/assets/552936fd-1c3f-4000-9b4b-bf420dbcdbef)
+
+These two voltages are the bias point mid amp and the amp output. The analog front end will be explained in depth the circuit theory section of the wiki, here we will gloss over the more in depth details. 
 
 The first thing we need to do is set the sensor resistor. The goal is to get the highest resistance that will not prevent the Arduino from functioning correctly. The higher the resistance, the bigger the signal we can detect.   
 
 ![20240806_224639](https://github.com/user-attachments/assets/68025d31-83a7-4764-8c7c-6ec5799af806)
   
-Reading the front of the board, you can see in the example that I have 7 ohms set up here. I have also had success with 20 ohms. But notice the LED gets pretty dim if you go too high and you risk browning out and resetting the Uno.
+Reading the front of the board, you can see in the example that I have 7 ohms set up here. But you can try different resistances. 
+**UPDATE:** It appears to work well with all resistors enabled (with the 8th user installed location shorted of course since we don't have anything there.)
 
 **IMPORTANT**  
 The #8 switch needs to be set to shorted (ON position). This switch is there to let you install a resistor of any resistance that you like into the R21 position and use that. Since there is nothing installed there currently, leaving it open and not shorted out will mean you do not complete the circuit and you will not power the Arduino. So if you are getting no power to the Arduino, check that.  
@@ -142,13 +143,18 @@ The #8 switch needs to be set to shorted (ON position). This switch is there to 
 Now we need to adjust our analog front end. The goal is to get as much amplification as possible without maxing out the system so we can detect the very tiny changes in current that the Arduino will use while it runs. Again, we are going to gloss over the details and go in depth in the circuit theory part of the wiki later.  
 
 Your goal will be to set the bias point to about 0.5V and the gain to about 2.5V.  
- 
-![Tune Gain](https://github.com/user-attachments/assets/c6188b8d-8f20-4220-857d-dbafb2ba35ca)
+
   
   
 ## Running the analysis
-Now we need to go to the Power Analysis Tab and hit Start. The program will press each key on the Arduino, capturing the power traces. You may have to run the test a couple times to compare and see a clear difference. Sometimes noise and timing shifts the traces slightly and we are trying to measure very small differences here. Your graph should look like the following.  
+Now we need to go to the Power Analysis by clicking the Go To Analysis button. There click on the Start Analysis button. The program will press each key on the Arduino, capturing the power traces. You may have to run the test a couple times to compare and see a clear difference. Sometimes noise and timing shifts the traces slightly and we are trying to measure very small differences here. Your graph should look like the following.  
 
-![Power Analysis Results](https://github.com/user-attachments/assets/56e1a0f5-e161-4ce6-8fb4-b9ce1f248c28)
+![Screenshot_20240929_113613](https://github.com/user-attachments/assets/25e061e9-9ee1-4147-a3d2-9803caec06ab)
+
   
 Here we see that Key three is clearly on a different execution path. Try modifying the Arduino code and see what affects it. Maybe change swap some wires so key 3 is now key 2 and see if your traces follow your results. 
+
+### Tips
+- Try using the cursor to read individual data points or drag over an area to zoom into the graph. 
+- Run multiple tests, the board is trying to read very small changes in current and sometimes electrical noise is just poorly timed.
+- If you are not seeing a strong difference, try lowering the bias voltage and raising the gain more. This will make the readings more sensitive. 
