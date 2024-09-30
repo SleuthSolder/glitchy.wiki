@@ -8,6 +8,8 @@ If you purchased a kit you should have everything you need already. If you didn'
 
 ## Preparing the Arduino
 We need to have a good connection to the power input of the ATMEGA chip on the Arduino. Traditionally you remove the capacitor to make it easier to glitch, but this demo works just fine with leaving the capacitor on. What we do need to do is solder some wires to the capacitor.  
+  
+**UPDATE:** It is possible to glitch the Arduino just connecting to the 5V and GND header pins with no soldering. This method may be less reliable as it's a higher resistance connection to the board. It may work less often or take longer to glitch. You need to make sure the jumpers are securely placed. But it does work and saves you from having to solder if you are not comfortable with that. The soldering method is still recommended if you have the ability to do so.
 
 Start by striping and "tinning" the tips of your wires with a little bit of solder to make it easier for the wire to adhere to the capacitor terminals.  
   
@@ -138,14 +140,13 @@ void unlock_system()
 ## Lets get to glitching!
 So bring up the web interface as described in the [Quick Start](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Quick-Start) guide. Go to the glitching tab. Click the start glitching button.  
   
-![Screenshot_20240807_013036](https://github.com/user-attachments/assets/2f1776d8-6df5-4b72-9b16-675134dfd1d6)
-  
+![Screenshot_20240929_113149](https://github.com/user-attachments/assets/a555294b-14fc-4d0f-bd53-d47e231d05ca)
+
+The next screen allows you to adjust the timing for your target. To learn more about what these do and why, see the theory section [here](https://github.com/miswired/glitchy/wiki/Learn-%E2%80%90-Theory-of-Glitching).
+
+Start glitching by pressing the Run Test button.  
   
 The Glitchy is now generating very fast and small shorts right after pressing the enter key. Then waiting a bit, and repeating. It will repeat each glitch duration three times and then make it a little bit longer until it detects that it has been successful by monitoring the unlocked pin. It's not an exact science and there will be some variability on what works each run. You should eventually see something like this:  
   
-![Screenshot_20240807_013320](https://github.com/user-attachments/assets/6a8fdf5d-43ac-4e29-852c-345e921cc34a)  
-  
-## Tuning the glitching process
-You may want to edit the glitching process. Start at a different delay, repeat it a different number of times, wait a different amount of time between each glitch. You can do that by editing this function in the Glitchy firmware. In the future we are planning to make all these parameters available in the web interface, but it's here for now.  
-  
-![Glitch editing](https://github.com/user-attachments/assets/1cef21a8-df71-431b-9693-ec0a85a620b7)
+![Screenshot_20240929_112951](https://github.com/user-attachments/assets/b7073396-4c89-4075-83b4-2c1abc97c4f1)
+
