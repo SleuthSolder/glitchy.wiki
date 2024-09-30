@@ -9,6 +9,7 @@
 ## Environment Setup
 - Kicad (TODO)
 - [Arduino IDE](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Arduino-Setup)
+- [Flashing Firmware](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Flashing-Firmware)
 
 
 ## Learning
