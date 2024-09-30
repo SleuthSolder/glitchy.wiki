@@ -7,7 +7,7 @@
 - [Configuring WiFi Settings](https://github.com/miswired/glitchy/wiki/Configuring-WIFI-Connection)
 
 ## Environment Setup
-- Kicad (TODO)
+- [Kicad](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-KiCad-Setup)
 - [Arduino IDE](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Arduino-Setup)
 - [Flashing Firmware](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Flashing-Firmware)
 
