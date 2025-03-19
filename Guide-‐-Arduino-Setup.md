@@ -1,4 +1,8 @@
-# Arduino Setup
+# Arduino Setup - **OUTDATED Code has been ported to PlatformIO**
+
+
+ Wiki left here for historical reference.   
+  
 
 - Install Arduino V1 IDE, not V2
   - Make sure to follow the Arduino setup instructions and if you are on Linux, add yourself the the appropriate group (usually dialout) to get access to write to the board. Also remove or disable modem manager if applicable to your install.
