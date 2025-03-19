@@ -8,8 +8,9 @@
 
 ## Environment Setup
 - [Kicad](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-KiCad-Setup)
-- [Arduino IDE](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Arduino-Setup)
-- [Flashing Firmware](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Flashing-Firmware)
+- PlatformIO (TODO)
+- [Arduino IDE - OLD](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Arduino-Setup)
+- [Flashing Firmware - OLD](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Flashing-Firmware)
 
 
 ## Learning
