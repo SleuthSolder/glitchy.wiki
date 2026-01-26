@@ -28,7 +28,7 @@
 *Task-oriented: Solve specific problems*
 
 - [Flashing Firmware](HowTo-Flash-Firmware) - Update device firmware
-- [Configuring WiFi](Configuring-WIFI-Connection) - WiFi settings
+- [Configuring WiFi](HowTo-Configure-WiFi) - WiFi settings
 - [KiCad Setup](Guide-‐-KiCad-Setup) - PCB design environment
 - [Arduino Setup](Guide-‐-Arduino-Setup) - Arduino IDE setup (legacy)
 
