@@ -1,19 +1,57 @@
-# Glitchy Main Page
+# Glitchy Documentation
 
-## Getting Started
-- [Glitchy Quick Start](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Quick-Start)
-- [First Power Glitching Attack](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-First-Power-Glitching-Attack)  
-- [First Power Analysis Attack](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-First-Power-Analysis-Attack)
-- [Configuring WiFi Settings](https://github.com/miswired/glitchy/wiki/Configuring-WIFI-Connection)
+**Glitchy** is an open-source hardware hacking educational kit that teaches power glitching and power analysis attacks on embedded systems.
 
-## Environment Setup
-- [Kicad](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-KiCad-Setup)
-- PlatformIO (TODO)
-- [Arduino IDE - OLD](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Arduino-Setup)
-- [Flashing Firmware - OLD](https://github.com/miswired/glitchy/wiki/Guide-%E2%80%90-Flashing-Firmware)
+---
 
+## Quick Navigation
 
-## Learning
-- [Theory of Power Glitching](https://github.com/miswired/glitchy/wiki/Learn-%E2%80%90-Theory-of-Glitching)
-- Theory of Power Analysis (TODO)
-- Circuit Explanation (TODO)
+| I want to... | Go to... |
+|--------------|----------|
+| Get started with Glitchy | [Quick Start](Guide-‐-Quick-Start) |
+| Do my first glitch attack | [First Power Glitching Attack](Guide-‐-First-Power-Glitching-Attack) |
+| Do power analysis | [First Power Analysis Attack](Guide-‐-First-Power-Analysis-Attack) |
+| Understand how glitching works | [Theory of Glitching](Learn-‐-Theory-of-Glitching) |
+
+---
+
+## Tutorials
+*Learning-oriented: Follow along to build skills*
+
+- [Quick Start](Guide-‐-Quick-Start) - Getting connected to Glitchy
+- [First Power Glitching Attack](Guide-‐-First-Power-Glitching-Attack) - Complete your first glitching attack
+- [First Power Analysis Attack](Guide-‐-First-Power-Analysis-Attack) - Learn power consumption analysis
+
+---
+
+## How-To Guides
+*Task-oriented: Solve specific problems*
+
+- [Flashing Firmware](Guide-‐-Flashing-Firmware) - Update device firmware
+- [Configuring WiFi](Configuring-WIFI-Connection) - WiFi settings
+- [KiCad Setup](Guide-‐-KiCad-Setup) - PCB design environment
+- [Arduino Setup](Guide-‐-Arduino-Setup) - Arduino IDE setup (legacy)
+
+---
+
+## Explanation
+*Understanding-oriented: Learn concepts and theory*
+
+- [Theory of Glitching](Learn-‐-Theory-of-Glitching) - How voltage glitching works
+
+---
+
+## Get Help
+
+- **Issues:** [GitHub Issues](https://github.com/miswired/glitchy/issues) - Report bugs or request features
+
+---
+
+## Project Links
+
+- **Source Code:** [github.com/miswired/glitchy](https://github.com/miswired/glitchy)
+- **Web GUI:** [github.com/pkopysci/miswired-glitchy-vue-app](https://github.com/pkopysci/miswired-glitchy-vue-app)
+
+---
+
+> **Disclaimer:** Glitchy is designed for educational purposes. Use responsibly and only on devices you own or have explicit permission to test.
