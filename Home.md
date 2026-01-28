@@ -27,6 +27,7 @@
 ## How-To Guides
 *Task-oriented: Solve specific problems*
 
+- [Set Up PlatformIO](HowTo-Setup-PlatformIO) - Development environment setup (recommended)
 - [Flashing Firmware](HowTo-Flash-Firmware) - Update device firmware
 - [Configuring WiFi](HowTo-Configure-WiFi) - WiFi settings
 - [Update Web GUI](HowTo-Update-WebGUI) - Update the web interface
