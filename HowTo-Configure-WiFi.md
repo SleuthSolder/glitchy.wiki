@@ -56,7 +56,6 @@ In client mode, Glitchy gets a dynamic IP. To find it:
 
 1. **Serial Monitor:** IP is printed at boot
 2. **Router Admin:** Check connected devices list
-3. **mDNS:** Try `http://glitchy.local` (if supported)
 
 ---
 
