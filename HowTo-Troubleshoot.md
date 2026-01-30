@@ -144,7 +144,7 @@ This guide helps diagnose and resolve common problems with Glitchy.
 **Solutions:**
 
 1. **Check WebSocket connection**
-   - Status indicator should show connected
+   - If controls are unresponsive, the WebSocket connection may have dropped
    - Refresh the page
 
 2. **Reset the device**

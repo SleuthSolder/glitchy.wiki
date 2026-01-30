@@ -101,7 +101,7 @@ pio run --target upload
 2. Insert into Glitchy
 3. Power on/reset Glitchy
 4. Clear browser cache and reload interface
-5. Check version in interface footer/settings
+5. Check version on the About page
 
 ---
 

@@ -55,7 +55,7 @@ SD Card/
 4. Connect to WiFi network
 5. Open browser to `http://192.168.4.1`
 6. **Clear browser cache** (Ctrl+Shift+R or Cmd+Shift+R)
-7. Verify new version in interface footer or settings
+7. Verify new version on the About page
 
 ---
 
@@ -157,7 +157,7 @@ See [Reference: Version Compatibility](Reference-Version-Compatibility)
 ### WebSocket Connection Failed
 
 **Version mismatch:**
-1. Check firmware version (Settings page or serial output)
+1. Check firmware version (About page or serial output)
 2. Ensure web GUI version matches
 3. Update firmware if needed
 
