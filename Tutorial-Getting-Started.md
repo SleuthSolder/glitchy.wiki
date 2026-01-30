@@ -92,11 +92,13 @@ By default, Glitchy creates its own WiFi access point.
 
 ## Step 6: Explore the Interface
 
-Take a moment to explore the main sections of the web interface:
+The interface uses a dark-themed design with a navigation bar across the top. On mobile devices, the navigation collapses into a hamburger menu. Take a moment to explore the main pages:
 
-- **Glitching tab** — Controls for power glitching attacks, including parameter configuration and test execution
-- **Power Analysis Setup** — Configuration for the analog front-end used in power analysis
-- **Power Analysis** — Capture and display power consumption traces
+- **Home** — The landing page with two action cards: one for Power Glitching and one for Power Analysis. Each card has a brief description and a button to get started.
+- **Glitch** — The power glitching control page. The left side has a form for entering timing parameters (start length, end length, step delay, delay between attempts, and attempts per length). The right side shows test results, including a spinning animation while running and a success or failure indicator when complete.
+- **Power Setup** — Configuration for the analog front-end used in power analysis. Includes a toggle to enable or disable ADC streaming, and two real-time graphs showing the amplifier gain and bias point voltages. Use this page to calibrate the hardware before capturing traces.
+- **Power Analysis** — Capture and display power consumption traces. Click Start Analysis to have Glitchy press each key on the target and record the power signatures. The results are displayed as overlaid line graphs for comparison.
+- **About** — Shows firmware and web interface version numbers, licensing information, and project links.
 
 You are now connected and ready to start using Glitchy.
 
