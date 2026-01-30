@@ -9,7 +9,7 @@ Thank you for your support and welcome to Glitchy!
 ## Getting Connected
 - Place the SD card in the SD card holder if it isn't already
 - Power the Glitchy though the micro-USB cable
-- By default the board will host it's own wifi server with an SSID of "ESP32-Access-Point" and a password of "123456789" (without quotes).
+- By default the board will host its own wifi server with an SSID of "Glitchy" and a password of "123456789" (without quotes).
   - Note: If you don't see the wifi pop up after plugging it in or you have trouble connecting, press the reset button. Sometimes it doesn't get a clean boot from the power cable. Working on that.
 - Open a browser and browse to the default IP of 192.168.4.1
 - You should now see the main welcome screen!
