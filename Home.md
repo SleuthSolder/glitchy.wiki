@@ -8,7 +8,7 @@
 
 | I want to... | Go to... |
 |--------------|----------|
-| Get started with Glitchy | [Quick Start](Guide-‐-Quick-Start) |
+| Get started with Glitchy | [Getting Started](Tutorial-Getting-Started) |
 | Do my first glitch attack | [First Power Glitching Attack](Guide-‐-First-Power-Glitching-Attack) |
 | Do power analysis | [First Power Analysis Attack](Guide-‐-First-Power-Analysis-Attack) |
 | Understand how glitching works | [Theory of Glitching](Learn-‐-Theory-of-Glitching) |
@@ -18,7 +18,7 @@
 ## Tutorials
 *Learning-oriented: Follow along to build skills*
 
-- [Quick Start](Guide-‐-Quick-Start) - Getting connected to Glitchy
+- [Getting Started](Tutorial-Getting-Started) - Getting connected to Glitchy
 - [First Power Glitching Attack](Guide-‐-First-Power-Glitching-Attack) - Complete your first glitching attack
 - [First Power Analysis Attack](Guide-‐-First-Power-Analysis-Attack) - Learn power consumption analysis
 
