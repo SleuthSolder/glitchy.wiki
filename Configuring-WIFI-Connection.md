@@ -13,4 +13,4 @@
 ![image](https://github.com/user-attachments/assets/90fbd432-fb98-4c40-9f3e-6ac794f430e8)  
   
 
-- We are currently working on making all these settings accessible from a configuration file on the SD card so no coding and programming will be needed. 
+> **Note:** See the updated [WiFi Configuration Guide](HowTo-Configure-WiFi) for current instructions.
