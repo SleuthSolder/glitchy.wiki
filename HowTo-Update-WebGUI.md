@@ -42,10 +42,13 @@ Your SD card should now contain:
 ```
 SD Card/
 ├── index.html
-├── app.js
-├── style.css
-└── [other web files]
+└── assets/
+    ├── index-[hash].js
+    ├── index-[hash].css
+    └── [other asset files]
 ```
+
+> **Note:** Vite uses hashed filenames (e.g., `index-HjK8x2.js`) for cache busting. The exact filenames will vary with each build.
 
 ### Step 5: Install and Verify
 
@@ -55,7 +58,7 @@ SD Card/
 4. Connect to WiFi network
 5. Open browser to `http://192.168.4.1`
 6. **Clear browser cache** (Ctrl+Shift+R or Cmd+Shift+R)
-7. Verify new version on the About page
+7. Verify the interface loads and functions correctly
 
 ---
 
@@ -71,8 +74,8 @@ If you want to build the web GUI yourself:
 ### Build Steps
 
 ```bash
-# Navigate to web GUI source
-cd glitchy/Code/WebGUI
+# Navigate to web GUI repository (separate from main glitchy repo)
+cd glitchy-vue-app
 
 # Install dependencies
 npm install
@@ -83,9 +86,20 @@ npm run build
 # Output files are in dist/ folder
 ```
 
+> **Note:** The web GUI source is in the `glitchy-vue-app` repository, which is separate from the main `glitchy` firmware repository.
+
 ### Deploy Build
 
-Copy contents of `dist/` folder to SD card root.
+Copy contents of `dist/` folder to SD card root. The Vite build produces:
+```
+dist/
+├── index.html
+├── favicon.ico (if present)
+└── assets/
+    ├── index-[hash].js
+    ├── index-[hash].css
+    └── [other chunks]
+```
 
 ---
 
@@ -120,17 +134,12 @@ sudo mkfs.vfat -F 32 /dev/sdX1
 
 ## Version Compatibility
 
-Web GUI version must match firmware version:
-
-| Firmware | Compatible Web GUI |
-|----------|-------------------|
-| 2.0.x | 2.0.x only |
-| 1.x | 1.x only |
-
-Mismatched versions cause:
+Web GUI and firmware should be from the same release. Mismatched versions may cause:
 - WebSocket connection failures
 - Missing features
 - JavaScript errors
+
+**Best practice:** Always download firmware and web GUI from the same GitHub release to ensure compatibility.
 
 See [Reference: Version Compatibility](Reference-Version-Compatibility)
 
@@ -157,9 +166,9 @@ See [Reference: Version Compatibility](Reference-Version-Compatibility)
 ### WebSocket Connection Failed
 
 **Version mismatch:**
-1. Check firmware version (About page or serial output)
-2. Ensure web GUI version matches
-3. Update firmware if needed
+1. Ensure firmware and web GUI are from the same release
+2. Download both components from the same GitHub release
+3. Update both if versions don't match
 
 ### Files Not Recognized
 

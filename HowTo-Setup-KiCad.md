@@ -29,7 +29,7 @@ Follow the installation instructions for your platform. Accept all default optio
 
 ### Step 3: Verify Version
 
-Glitchy's PCB was designed with **KiCad 8.0.4**. Ensure you're using version 8.0.4 or newer for full compatibility.
+Glitchy's PCB was designed with **KiCad 8.0**. Ensure you're using version 8.0 or newer for full compatibility.
 
 Check version: **Help → About KiCad**
 
@@ -72,7 +72,7 @@ A comfortable color scheme for extended use. Purely aesthetic.
 
 ### Step 1: Locate Project Files
 
-Navigate to: `glitchy/Hardware/KiCad/`
+Navigate to: `glitchy/PCB/`
 
 ### Step 2: Open Project
 

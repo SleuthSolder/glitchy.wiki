@@ -65,26 +65,24 @@ This guide helps diagnose and resolve common problems with Glitchy.
 
 **Solutions:**
 
-1. **Wait for boot**
-   - WiFi starts ~10-30 seconds after power-on
-   - Wait and refresh your WiFi list
+1. **Wait a moment**
+   - WiFi starts within a few seconds of power-on
+   - Refresh your WiFi list
 
 2. **Reset the device**
    - Press RST button
    - Wait for WiFi to restart
 
-3. **Check SD card**
-   - SD card must be present for web interface to work
-   - Verify SD card is inserted correctly
-
-4. **Verify mode**
+3. **Verify mode**
    - Device might be in Client mode, not AP mode
    - Check if you previously configured Client mode
-   - Factory reset may be needed
+   - Re-flash firmware to restore AP mode
 
-5. **Check for interference**
+4. **Check for interference**
    - Move closer to the device
    - Reduce WiFi congestion (2.4GHz band)
+
+> **Note:** The WiFi AP broadcasts independently of the SD card. If you can see the network but the web interface doesn't load, check the SD card.
 
 ### Connected but no internet warning
 
@@ -271,8 +269,7 @@ This guide helps diagnose and resolve common problems with Glitchy.
 
 1. **Check USB connection**
 2. **Install USB drivers**
-   - CP210x: [Silicon Labs](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
-   - CH340: [WCH](http://www.wch-ic.com/downloads/CH341SER_EXE.html)
+   - [CP210x drivers](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) from Silicon Labs (Glitchy uses CP2102N)
 3. **Linux users:** Add user to dialout group
    ```bash
    sudo usermod -aG dialout $USER
@@ -303,14 +300,14 @@ This guide helps diagnose and resolve common problems with Glitchy.
 **"Library not found"**
 
 ```bash
-pio lib install
-pio platform update espressif32
+pio pkg install
+pio pkg update -p espressif32
 ```
 
 **"Board not found"**
 
 ```bash
-pio platform install espressif32
+pio pkg install -p espressif32
 ```
 
 ---

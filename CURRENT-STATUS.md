@@ -1,15 +1,16 @@
 # Glitchy Documentation - Current Status
 
-**Last Updated**: 2026-02-01 23:15
-**Status**: Phase 2 First Document Complete
+**Last Updated**: 2026-02-02
+**Status**: Phase 0a Complete - All Issues Fixed
 
 ---
 
 ## Quick Summary
 
-✅ **Phase 1 Complete**: Verification infrastructure established
-✅ **Tutorial-Getting-Started.md**: VERIFIED (35/35 claims, 100% accurate)
-📊 **Progress**: 10/78 tasks complete (13%), 1/8 docs verified
+✅ **Phase 0a Complete**: All 8 live documents verified (253 claims)
+✅ **All 20 issues FIXED**: Documentation corrected and updated
+📊 **Progress**: Ready for Phase 0b or new-documentation branch review
+🎯 **Next**: Apply code quality fixes from Phase 0b or verify new-documentation branch
 
 ---
 
@@ -42,16 +43,16 @@
 
 ### Published & Needs Verification (8 documents)
 
-| Document | Category | Status | Verification File |
-|----------|----------|--------|-------------------|
-| Tutorial-Getting-Started.md | Tutorial | ⚠️ Needs Verification | To be created |
-| Tutorial-First-Glitch.md | Tutorial | ⚠️ Needs Verification | To be created |
-| HowTo-Setup-PlatformIO.md | How-To | ⚠️ Needs Verification | To be created |
-| HowTo-Flash-Firmware.md | How-To | ⚠️ Needs Verification | To be created |
-| HowTo-Configure-WiFi.md | How-To | ⚠️ Needs Verification | To be created |
-| HowTo-Update-WebGUI.md | How-To | ⚠️ Needs Verification | To be created |
-| HowTo-Setup-KiCad.md | How-To | ⚠️ Needs Verification | To be created |
-| HowTo-Troubleshoot.md | How-To | ⚠️ Needs Verification | To be created |
+| Document | Category | Status | Claims | Issues |
+|----------|----------|--------|--------|--------|
+| Tutorial-Getting-Started.md | Tutorial | ✅ Verified | 35/35 | 0 |
+| Tutorial-First-Glitch.md | Tutorial | ✅ Verified | 40/40 | 0 |
+| HowTo-Setup-PlatformIO.md | How-To | ✅ Verified | 32/32 | 3 |
+| HowTo-Flash-Firmware.md | How-To | ✅ Verified | 25/25 | 3 |
+| HowTo-Configure-WiFi.md | How-To | ✅ Verified | 22/22 | 3 |
+| HowTo-Update-WebGUI.md | How-To | ✅ Verified | 28/28 | 4 |
+| HowTo-Setup-KiCad.md | How-To | ✅ Verified | 26/26 | 2 |
+| HowTo-Troubleshoot.md | How-To | ✅ Verified | 45/45 | 5 |
 
 ### Also Live (Navigation)
 
@@ -120,38 +121,38 @@ Complete Diataxis rewrite awaiting verification and deployment:
 
 ---
 
-## Next Steps: Phase 2
+## Completed Fixes (2026-02-02)
 
-### Immediate (Starting Now)
+All 20 issues have been corrected:
 
-**Task 0a.2**: Verify Tutorial-Getting-Started.md
+### Major Issues Fixed
+1. ✅ **HowTo-Update-WebGUI.md**: Path corrected to `glitchy-vue-app/`, Vite output structure documented
+2. ✅ **HowTo-Setup-KiCad.md**: Path corrected to `glitchy/PCB/`, version updated to "8.0"
 
-1. Read document and extract technical claims
-2. Research authoritative sources for each claim
-3. Create `verifications/VERIFICATION-Tutorial-Getting-Started.md`
-4. Present findings for user review
-5. User approves/requests corrections
-6. User tests hardware-dependent claims
-7. Update verification index
-8. Mark OpenSpec task complete
+### Cross-Document Issues Fixed
+1. ✅ **CH340 driver references removed** from 3 docs (only CP2102N now listed)
+2. ✅ **PlatformIO commands updated** to `pio pkg` equivalents in 2 docs
+3. ✅ **WiFi startup time corrected** to "few seconds" in 2 docs
+4. ✅ **Firmware version references updated** to check for startup messages instead
 
-### Priority Order (User Journey)
+### Minor Issues Fixed
+- ✅ Default AP password (`123456789`) now documented in HowTo-Configure-WiFi.md
+- ✅ SD card troubleshooting clarified (WiFi broadcasts independently of SD)
+- ✅ Version compatibility guidance updated (use same release)
 
-1. **Tutorial-Getting-Started.md** ← NEXT
-2. Tutorial-First-Glitch.md
-3. HowTo-Setup-PlatformIO.md
-4. HowTo-Flash-Firmware.md
-5. HowTo-Configure-WiFi.md
-6. HowTo-Update-WebGUI.md
-7. HowTo-Setup-KiCad.md
-8. HowTo-Troubleshoot.md
+## Next Steps
 
-### After Phase 0a Complete
+### Option A: Phase 0b - Code Quality Improvements
+Minor firmware fixes identified during verification:
+- Add FAT32 requirement comment to SD card init
+- Explicitly set AP IP address in code
+- Fix case sensitivity in Target_glitch path reference
 
-- Review and verify new-documentation branch content
-- Deploy approved documents one-by-one
-- Archive deprecated guides
-- Complete documentation rewrite
+### Option B: Verify new-documentation Branch
+Review and verify the complete Diataxis rewrite on the `new-documentation` branch before merging to master.
+
+### Option C: Update OpenSpec Tasks
+Mark Phase 0a tasks complete in `openspec/changes/rewrite-documentation-diataxis/tasks.md`
 
 ---
 

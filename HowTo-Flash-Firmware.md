@@ -72,7 +72,8 @@ pio run --target upload
 
 1. Open Serial Monitor (115200 baud)
 2. Press RST button
-3. Verify version number in boot output
+3. Verify startup messages appear (WiFi AP info, SD card detection)
+4. Connect to WiFi and confirm web interface loads
 
 ---
 
@@ -111,8 +112,8 @@ pio run --target upload
 
 **"No serial port found"**
 - Check USB connection
-- Install drivers: [CP210x](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) or [CH340](http://www.wch-ic.com/downloads/CH341SER_EXE.html)
-- Ubuntu, it's common to need to add your user to dialout to have access to the serial port: `sudo usermod -aG dialout $USER`
+- Install drivers: [CP210x](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) (Silicon Labs)
+- On Linux, add user to dialout group: `sudo usermod -aG dialout $USER`
 
 **"Timeout waiting for download"**
 1. Hold BOOT button on ESP32-S3
@@ -129,15 +130,15 @@ sudo chmod 666 /dev/ttyUSB0
 
 ### Web GUI Not Loading
 
-- Verify files copied to SD card root
-- Check file names match exactly
+- Verify files copied to SD card root (including `assets/` folder)
+- Check that `index.html` exists at root level
 - Try reformatting SD card as FAT32
 - Clear browser cache completely
 
 ### Version Mismatch Errors
 
-- Update both firmware AND web GUI
-- Ensure versions match
+- Update both firmware AND web GUI together
+- Download matching versions from the same release
 - See [compatibility guide](Reference-Version-Compatibility)
 
 ---

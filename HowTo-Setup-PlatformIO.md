@@ -158,17 +158,17 @@ After successful upload:
 ### Build Errors
 
 **"Library not found"**
-- Run `pio lib install` to refresh dependencies
+- Run `pio pkg install` to refresh dependencies
 - Check internet connection
 
 **"Board not found"**
-- Run `pio platform update espressif32`
+- Run `pio pkg update -p espressif32`
 
 ### Upload Errors
 
 **"No serial port found"**
 - Check USB cable connection
-- Install USB drivers if needed (CP210x or CH340 depending on your board)
+- Install [CP210x USB drivers](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) from Silicon Labs
 - On Linux, add user to `dialout` group: `sudo usermod -aG dialout $USER`
 
 **"Upload failed, timeout"**

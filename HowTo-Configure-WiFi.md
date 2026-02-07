@@ -25,7 +25,8 @@ This guide explains how to configure Glitchy's WiFi settings, including switchin
 
 ### How It Works
 
-- Glitchy creates a WiFi network named "Glitchy" (or similar)
+- Glitchy creates a WiFi network named "Glitchy"
+- Default password: `123456789`
 - Your computer connects directly to Glitchy
 - No internet access through this connection
 - IP address: `192.168.4.1`
@@ -33,8 +34,8 @@ This guide explains how to configure Glitchy's WiFi settings, including switchin
 ### Connecting in AP Mode
 
 1. Power on Glitchy
-2. Wait 10-30 seconds for WiFi to start
-3. On your computer, connect to "Glitchy" network
+2. Wait a few seconds for WiFi to start
+3. On your computer, connect to "Glitchy" network (default password: `123456789`)
 4. Open browser to `http://192.168.4.1`
 
 
@@ -85,10 +86,10 @@ To change the network name, credentials, or mode:
 
 ### Can't Find AP Network
 
-1. **Wait longer** — WiFi takes 10-30 seconds to start
+1. **Wait a moment** — WiFi starts within a few seconds of power-on
 2. **Reset device** — Press RST button
-3. **Check SD card** — Must be present and valid
-4. **Verify mode** — May be in client mode
+3. **Verify mode** — May be in client mode instead of AP mode
+4. **Check for interference** — Move closer to Glitchy, reduce 2.4GHz congestion
 
 ### Client Mode Won't Connect
 
